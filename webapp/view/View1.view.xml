@@ -1,0 +1,47 @@
+<mvc:View controllerName="cicdproject.controller.View1"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="page" title="{i18n>title}">
+        <Table
+            id="productsTable"
+            items="{
+                path: '/Products',
+                sorter: {
+                    path: 'ProductName',
+                    descending: false
+                }
+            }"
+            inset="false"
+            growing="true"
+            growingThreshold="10">
+            <columns>
+                <Column>
+                    <Text text="Product ID" />
+                </Column>
+                <Column>
+                    <Text text="Product Name" />
+                </Column>
+                <Column>
+                    <Text text="Category" />
+                </Column>
+                <Column>
+                    <Text text="Unit Price" />
+                </Column>
+                <Column>
+                    <Text text="Units In Stock" />
+                </Column>
+            </columns>
+            <items>
+                <ColumnListItem>
+                    <cells>
+                        <Text text="{ProductID}" />
+                        <Text text="{ProductName}" />
+                        <Text text="{Category/CategoryName}" />
+                        <Text text="{UnitPrice}" />
+                        <Text text="{UnitsInStock}" />
+                    </cells>
+                </ColumnListItem>
+            </items>
+        </Table>
+    </Page>
+</mvc:View>
