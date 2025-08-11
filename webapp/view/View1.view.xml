@@ -1,7 +1,7 @@
 <mvc:View controllerName="cicdproject.controller.View1"
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
-    <Page id="page" title="{i18n>}">
+    <Page id="page" title="{i18n>title}">
         <Table
             id="productsTable"
             items="{
